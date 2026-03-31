@@ -13,10 +13,20 @@ They will actively hunt the player upon spotting them. Ghosts can come in many f
 Ghosts will stop hunting the player upon losing them. They may stop early depending on player behavior (see [attributes](#attributes) section).
 
 ## Attributes
-attribs (what it does, general info, etc)
+Ghosts use a dynamic adaption AI system, meaning they will change dependent on how the player reacts; the speed in which they adapt is dependent on gamemode settings.\
+Ghosts are incredibly smart, so it is hard to bait a ghost into walking into a trap. Some ghosts are more willing to go as a "test" for danger.
+
+## Stats
+HP: 1\
+Damage: 1\
+Speed: medium\
+Spawn Rate: high
 
 ## Strengths
-strengths
+Ghosts can be effective in groups and will coordinate attacks to most effectively kill the player.\
+Similarly to the [Swarm Ghost](Swarm-Ghost-(Ghost)), they are most effective when the player is caught off guard.\
+Ghosts are known to check hiding spots the player may have gone in.
 
 ## Weaknesses
-weaknesses
+Smart, erratic movement will throw their AI off and thus confuse their training.\
+Strong positioning is a good counter to coordinated attacks.

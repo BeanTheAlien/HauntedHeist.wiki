@@ -7,3 +7,4 @@ You can find all sorts of information here, such as:
 - Locations
 - Models
 - Sounds
+- Items
