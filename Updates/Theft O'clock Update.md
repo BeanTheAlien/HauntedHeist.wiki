@@ -1,4 +1,4 @@
-# Team Heist Update (Update)
+# Theft O'clock Update (Update)
 Introduces looting mechanics and the `Backpack`. Introduces the `Loadbearing Mare`.
 
 Loot is measured in *horse*, with a reference weight of 421,84 kg (930 lbs).
