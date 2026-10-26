@@ -1,2 +1,2 @@
 # Raven's Nest Update (Update)
-Introduces Goth Girl and the Bar.
+Introduces [Goth Girl](<Goth Girl (NPC)>) and the [Bar](<Bar (Location)>).
